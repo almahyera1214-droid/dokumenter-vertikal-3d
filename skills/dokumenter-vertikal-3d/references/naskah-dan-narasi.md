@@ -34,3 +34,46 @@
 | "Penyebabnya diperdebatkan" | pindah ke diorama penampang |
 | "pengeboran" / "gempa" | label & cahaya muncul di masing-masing |
 | "ada di bawahnya" | garis jejak kampung menyala di bawah permukaan |
+
+## Sistem Dokumenter Multi-Topik
+
+Sistem harus dapat membuat dokumenter tentang berbagai kategori:
+
+1. Sejarah dan peradaban.
+2. Ekonomi dan bisnis.
+3. Sains dan teknologi.
+4. Alam dan lingkungan.
+5. Geografi dan budaya.
+6. Misteri dan penemuan.
+7. Tokoh dan biografi.
+8. Bencana dan peristiwa dunia.
+
+### Pemilihan Dunia Visual
+
+- Analisis topik sebelum membuat adegan.
+- Pilih lingkungan 3D yang sesuai dengan topik.
+- Jangan menggunakan lingkungan Lumpur Lapindo untuk semua dokumenter.
+- Pertahankan konsistensi lingkungan dalam satu cerita.
+- Gunakan objek 3D yang relevan dengan narasi.
+- Sesuaikan kamera, pencahayaan, warna, dan atmosfer dengan tema.
+
+### Sistem Naskah Universal
+
+- Buat naskah berdasarkan topik yang diminta.
+- Gunakan bahasa yang mudah dipahami.
+- Susun cerita dengan pembukaan, isi, dan penutup.
+- Pastikan fakta dan tanggal dapat diverifikasi.
+- Cantumkan sumber informasi.
+- Hindari mengarang fakta atau visualisasi yang menyesatkan.
+
+### Sistem Produksi Fleksibel
+
+Pengguna dapat menentukan:
+- Topik dokumenter.
+- Durasi video.
+- Bahasa narasi.
+- Karakter suara.
+- Gaya visual.
+- Format video.
+
+Jika pengguna tidak menentukan pilihan, gunakan pengaturan standar proyek.
