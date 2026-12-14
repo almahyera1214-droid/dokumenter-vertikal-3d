@@ -53,3 +53,42 @@ Serahkan file HTML. Bilang: buka di Chrome/Edge komputer → Ekspor MP4 1080×19
 - Apa yang sudah dicek (frame diam) dan yang belum (gerak penuh, pelafalan nama tempat di VO).
 - Gaya diorama miniatur sinematik, bukan fotorealistis; jarak dan skala dipadatkan.
 - Paket ElevenLabs gratis: cek syarat atribusi dan komersial.
+
+## Mode Dokumenter Multi-Topik
+
+Gunakan sistem ini untuk membuat berbagai jenis dokumenter, bukan hanya Lumpur Lapindo.
+
+### Kategori Dokumenter
+- Sejarah dan peradaban.
+- Sains dan teknologi.
+- Ekonomi dan bisnis.
+- Alam dan lingkungan.
+- Geografi dan budaya.
+- Misteri dan penemuan.
+- Tokoh dan biografi.
+- Bencana dan peristiwa dunia.
+
+### Pemilihan Visual Otomatis
+- Analisis topik sebelum membangun dunia 3D.
+- Pilih lingkungan, objek, dan atmosfer sesuai topik.
+- Jangan menggunakan aset Lumpur Lapindo untuk semua topik.
+- Pertahankan konsistensi visual dan kesinambungan adegan.
+- Gunakan beberapa lingkungan jika cerita membutuhkannya.
+
+### Integrasi Referensi
+- Baca references/naskah-dan-narasi.md.
+- Terapkan aturan naskah dan narasi universal.
+- Pertahankan sinkronisasi narasi, timestamp, dan visual.
+- Pastikan fakta dan sumber dapat diperiksa.
+- Jangan mengarang data atau peristiwa sejarah.
+
+### Pengaturan Pengguna
+Izinkan pengguna menentukan:
+- Topik dokumenter.
+- Durasi video.
+- Bahasa narasi.
+- Karakter suara.
+- Gaya visual.
+- Format video.
+
+Jika pengaturan tidak diberikan, gunakan standar proyek.
